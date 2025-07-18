@@ -22,4 +22,8 @@ Proposed ddata structure for the 75 reports provided:
     "certification_statement": "..."
   }
 ```
-## Nico Cervical cancer Pathology reports
+### short metadata
+
+```JSON
+{}
+```
