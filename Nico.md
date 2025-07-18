@@ -30,23 +30,9 @@ Proposed data structure for the 75 reports provided:
 
 ```JSON
 {
-  "Chronic cervicitis": {
-    "enum": [     "yes",
-      "no"
-    ]
-  },
-  "HPV 18": {
-    "enum": [
-      "yes",
-      "no"
-    ]
-  },
-  "Transformation Zone/Endocervical Glands": {
-    "enum": [
-      "Present",
-      "Absent"
-    ]
-  }
+  "Chronic cervicitis": {"enum": ["yes","no"]},
+  "HPV 18": {"enum": ["yes","no"]},
+  "Transformation Zone/Endocervical Glands": {"enum": ["Present","Absent"]}
 }
 ```
 ## Wrangling 
