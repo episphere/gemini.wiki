@@ -44,3 +44,25 @@ txt = await(await fetch('https://raw.githubusercontent.com/episphere/gemini/main
 rows=txt.split(/\r\n/).slice(0,-1) // blank tail removed
 rows=rows.map(function(row){return {txt:row,id:row.match(/[\w]+/)[0]}})
 ```
+### list possible diagnostics
+
+```javascript
+dt = await (await fetch('https://raw.githubusercontent.com/episphere/gemini/main/doc/Electronic path data exa mple(Sheet1)2_5_pro.json')).json();
+diagnostics=[]
+specimens=[]
+dt.forEach(function(d,i){
+    try{
+        d.specimens.forEach((sp,j)=>{
+            sp.diagnosis.forEach((dia,k)=>{
+                diagnostics.push(dia)
+            })
+            4
+        })
+        4
+    }
+    catch(err){
+        console.log(err)
+    }
+})
+diagnostics=[...new Set(diagnostics)]
+```
