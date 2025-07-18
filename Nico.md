@@ -26,7 +26,7 @@ Proposed data structure for the 75 reports provided:
     "certification_statement": "..."
   }
 ```
-### short metadata
+### short schema metadata
 
 ```JSON
 {
