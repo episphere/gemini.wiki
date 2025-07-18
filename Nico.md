@@ -3,7 +3,7 @@ Notes on data structure with the help of Gemini 2.5 PRO
 
 Proposed ddata structure for the 76 reports provided:
 
-```
+```javascript
 {
     "report_id": "...",
     "clinical_history": "...",
