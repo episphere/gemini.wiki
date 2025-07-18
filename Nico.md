@@ -1,7 +1,11 @@
 ## Nico's Cervical cancer Pathology reports
 Notes on data structure with the help of Gemini 2.5 PRO
 
-Proposed ddata structure for the 75 reports provided:
+### Data
+```javascript
+dt = await (await fetch('https://raw.githubusercontent.com/episphere/gemini/main/doc/Electronic path data exa mple(Sheet1)2_5_pro.json')).json()
+```
+Proposed data structure for the 75 reports provided:
 
 ```JSON
 {
