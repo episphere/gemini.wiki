@@ -29,5 +29,9 @@ Proposed data structure for the 75 reports provided:
 ### short metadata
 
 ```JSON
-{}
+{
+"Chronic cervicitis":"yes/no",
+"HPV 18":"yes/no",
+"Transformation Zone/Endocervical Glands":"Present/Absent"
+}
 ```
