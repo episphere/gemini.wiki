@@ -35,3 +35,4 @@ Proposed data structure for the 75 reports provided:
 "Transformation Zone/Endocervical Glands":"Present/Absent"
 }
 ```
+# Wrangling 
