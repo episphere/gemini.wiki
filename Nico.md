@@ -35,6 +35,78 @@ Proposed data structure for the 75 reports provided:
   "Transformation Zone/Endocervical Glands": {"enum": ["Present","Absent"]}
 }
 ```
+generated schema
+```javascript
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "Chronic cervicitis": {
+      "type": "object",
+      "properties": {
+        "enum": {
+          "type": "array",
+          "items": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "required": [
+        "enum"
+      ]
+    },
+    "HPV 18": {
+      "type": "object",
+      "properties": {
+        "enum": {
+          "type": "array",
+          "items": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "required": [
+        "enum"
+      ]
+    },
+    "Transformation Zone/Endocervical Glands": {
+      "type": "object",
+      "properties": {
+        "enum": {
+          "type": "array",
+          "items": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "required": [
+        "enum"
+      ]
+    }
+  },
+  "required": [
+    "Chronic cervicitis",
+    "HPV 18",
+    "Transformation Zone/Endocervical Glands"
+  ]
+}
+```
+
 ## Wrangling 
 
 ### text to indexed rows
