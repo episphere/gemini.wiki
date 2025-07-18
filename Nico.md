@@ -1,7 +1,7 @@
-# Nico's Cervical cancer Pathology reports
+## Nico's Cervical cancer Pathology reports
 Notes on data structure with the help of Gemini 2.5 PRO
 
-Proposed ddata structure for the 76 reports provided:
+Proposed ddata structure for the 75 reports provided:
 
 ```JSON
 {
