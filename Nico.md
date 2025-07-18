@@ -56,9 +56,7 @@ dt.forEach(function(d,i){
             sp.diagnosis.forEach((dia,k)=>{
                 diagnostics.push(dia)
             })
-            4
         })
-        4
     }
     catch(err){
         console.log(err)
