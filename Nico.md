@@ -71,7 +71,9 @@ generated schema
    "required": [
       "Chronic cervicitis",
       "HPV 18",
-)
+      "Transformation Zone/Endocervical Glands"
+   ]
+}
 ```
 
 ## Wrangling 
