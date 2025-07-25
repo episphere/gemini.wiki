@@ -38,73 +38,40 @@ Proposed data structure for the 75 reports provided:
 generated schema
 ```javascript
 {
-  "$schema": "http://json-schema.org/draft-04/schema#",
-  "type": "object",
-  "properties": {
-    "Chronic cervicitis": {
-      "type": "object",
-      "properties": {
-        "enum": {
-          "type": "array",
-          "items": [
-            {
-              "type": "string"
-            },
-            {
-              "type": "string"
-            }
-          ]
-        }
+   "$schema": "http://json-schema.org/draft-07/schema#",
+   "title": "Cervical Health Data",
+   "description": "A schema for recording basic cervical health indicators.",
+   "type": "object",
+   "properties": {
+      "Chronic cervicitis": {
+         "description": "Indicates the presence or absence of chronic cervicitis.",
+         "type": "string",
+         "enum": [
+            "yes",
+            "no"
+         ]
       },
-      "required": [
-        "enum"
-      ]
-    },
-    "HPV 18": {
-      "type": "object",
-      "properties": {
-        "enum": {
-          "type": "array",
-          "items": [
-            {
-              "type": "string"
-            },
-            {
-              "type": "string"
-            }
-          ]
-        }
+      "HPV 18": {
+         "description": "Indicates the presence or absence of HPV type 18.",
+         "type": "string",
+         "enum": [
+            "yes",
+            "no"
+         ]
       },
-      "required": [
-        "enum"
-      ]
-    },
-    "Transformation Zone/Endocervical Glands": {
-      "type": "object",
-      "properties": {
-        "enum": {
-          "type": "array",
-          "items": [
-            {
-              "type": "string"
-            },
-            {
-              "type": "string"
-            }
-          ]
-        }
-      },
-      "required": [
-        "enum"
-      ]
-    }
-  },
-  "required": [
-    "Chronic cervicitis",
-    "HPV 18",
-    "Transformation Zone/Endocervical Glands"
-  ]
-}
+      "Transformation Zone/Endocervical Glands": {
+         "description": "Indicates the presence or absence of the transformation zone or endocervical glands.",
+         "type": "string",
+         "enum": [
+            "Present",
+            "Absent"
+         ]
+      }
+   },
+   "required": [
+      "Chronic cervicitis",
+      "HPV 18",
+)
 ```
 
 ## Wrangling 
