@@ -105,3 +105,9 @@ dt.forEach(function(d,i){
 })
 diagnostics=[...new Set(diagnostics)]
 ```
+## information extraction
+```javascript
+res=[];for(var i=0;i<75;i++){
+   res[i] = await (await import('https://episphere.github.io/gemini/extractNico.mjs')).extractNico(i)
+}
+```
