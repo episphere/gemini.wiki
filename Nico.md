@@ -107,7 +107,12 @@ diagnostics=[...new Set(diagnostics)]
 ```
 ## information extraction
 ```javascript
-res=[];for(var i=0;i<75;i++){
+const wait = (milliseconds=1000) => {
+  return new Promise(resolve => setTimeout(resolve, milliseconds));
+};
+res=[];
+for(var i=0;i<75;i++){
+wait();
    res[i] = await (await import('https://episphere.github.io/gemini/extractNico.mjs')).extractNico(i)
 }
 ```
