@@ -121,3 +121,9 @@ wait();
 ```javascript
 res75 = await (await import('https://episphere.github.io/gemini/extractNico.mjs')).extractNico75()
 ```
+
+## extracting schema for a particular report (ith):
+```javascript
+i=9;
+res_i = await (await import('https://episphere.github.io/gemini/extractNico.mjs')).extractNico(i)
+```
