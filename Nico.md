@@ -116,3 +116,8 @@ wait();
    res[i] = await (await import('https://episphere.github.io/gemini/extractNico.mjs')).extractNico(i)
 }
 ```
+## extract schema from all 75 reports as a single command:
+
+```javascript
+res75 = await (await import('https://episphere.github.io/gemini/extractNico.mjs')).extractNico75()
+```
