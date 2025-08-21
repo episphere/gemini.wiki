@@ -129,7 +129,7 @@ res_i = await (await import('https://episphere.github.io/gemini/extractNico.mjs'
 ```
 ## checking the session
 
-When running a batch of information extractions by in-browser AI nicoExtract75, you can keep an eye on the shares session. For example, when running extractNico75,
+When running a batch of information extractions by in-browser AI nicoExtract75, you can keep an eye on the shared session. For example, when running extractNico75,
 ```javascript
 nicoReps = await (await import('https://episphere.github.io/gemini/extractNico.mjs'));
 ```
