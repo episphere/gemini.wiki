@@ -133,7 +133,7 @@ When running a batch of information extractions by in-browser AI nicoExtract75, 
 ```javascript
 nicoReps = await (await import('https://episphere.github.io/gemini/extractNico.mjs'));
 ```
-the session is externally available since it is exported (note [export{extractNico, extractNico75, session}](https://github.com/episphere/gemini/blob/main/extractNico.mjs#L69) at the end of ```extractNico.mjs``` module). As a consequence, the session is available as nicoReps.session:
+the session is externally available since it is exported (note [export { extractNico, extractNico75, session }](https://github.com/episphere/gemini/blob/main/extractNico.mjs#L69) at the end of ```extractNico.mjs``` module). As a consequence, the session is available as nicoReps.session:
 ```javascript
 session = nicoReps.session
 ```
