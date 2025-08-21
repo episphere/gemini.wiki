@@ -127,3 +127,19 @@ res75 = await (await import('https://episphere.github.io/gemini/extractNico.mjs'
 i=9;
 res_i = await (await import('https://episphere.github.io/gemini/extractNico.mjs')).extractNico(i)
 ```
+## checking the session
+
+When running a batch of information extractions by in-browser AI nicoExtract75, you can keep an eye on the shares session. For example, when running extractNico75,
+```javascript
+nicoReps = await (await import('https://episphere.github.io/gemini/extractNico.mjs'));
+```
+the session is externally available since it is exported (note [export{extractNico, extractNico75, session}](https://github.com/episphere/gemini/blob/main/extractNico.mjs#L69) at the end of ```extractNico.mjs``` module). As a consequence, the session is available as nicoReps.session:
+```javascript
+session = nicoReps.session
+```
+Everytime you call for the session you get something like 
+```json
+LanguageModel {inputUsage: 3081, inputQuota: 9216, topK: 3, temperature: 1, onquotaoverflow: null}
+```
+
+
