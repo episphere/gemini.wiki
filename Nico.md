@@ -137,7 +137,7 @@ the session is externally available since it is exported (note [export { extract
 ```javascript
 session = nicoReps.session
 ```
-Everytime you call for the session you get something like 
+Everytime you call for the ```session``` you get something like 
 ```javascript
 LanguageModel {inputUsage: 3081, inputQuota: 9216, topK: 3, temperature: 1, onquotaoverflow: null}
 ```
