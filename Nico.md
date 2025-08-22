@@ -142,7 +142,7 @@ Everytime you call for the ```session``` you get something like
 LanguageModel {inputUsage: 3081, inputQuota: 9216, topK: 3, temperature: 1, onquotaoverflow: null}
 ```
 ## Show me the data results
-If you only came here for the information extraction results results then there you have it:
+If you only came here for the information extraction results then there you have it:
 ```javascript
 res = await (await fetch('https://raw.githubusercontent.com/episphere/gemini/refs/heads/main/nicoExtracted.json')).json()
 ```
