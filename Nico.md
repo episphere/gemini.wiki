@@ -144,12 +144,31 @@ LanguageModel {inputUsage: 3081, inputQuota: 9216, topK: 3, temperature: 1, onqu
 ## checking the results
 the ```res``` method was written to record which report (out of 75) was processed. for example, if you want to compare report 9 with report 29,
 ```javascript
+res = await nicoReps.extractNico(3);
 res = await nicoReps.extractNico(9);
-res = await nicoReps.extractNico(29);
 ```
 you just have to call the res method res
 ```javascript
-'[\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   {\n      "Chronic cervicitis": "yes",\n      "HPV 18": "yes",\n      "Transformation Zone/Endocervical Glands": "Present"\n   },\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   null,\n   {\n      "Chronic cervicitis": "no",\n      "HPV 18": "yes",\n      "Transformation Zone/Endocervical Glands": "Present"\n   }\n]'
+[
+   null,
+   null,
+   null,
+   {
+      "Chronic cervicitis": "yes",
+      "HPV 18": "no",
+      "Transformation Zone/Endocervical Glands": "Present"
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   {
+      "Chronic cervicitis": "yes",
+      "HPV 18": "no",
+      "Transformation Zone/Endocervical Glands": "Present"
+   }
+]
 ```
 ## Show me the data results
 If you only came here for the information extraction results then there you have it:
